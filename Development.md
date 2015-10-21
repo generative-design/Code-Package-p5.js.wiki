@@ -2,7 +2,7 @@
 
 Interested in contributing? Mega!
 
-First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@generative-gestaltung.de) to let us know you're interested! If it's not on the [issues list](https://github.com/generative-design/Code-Package-p5.js/issues), add it. If it's already on this issues list, assign it to yourself or comment on the issue indicating you're working on it. Go ahead and implement it. Submit afterwards a pull request against the master branch (see below for instructions for getting set up for development).
+First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@generative-gestaltung.de) to let us know you're interested! If it's not on the [issues list](https://github.com/generative-design/Code-Package-p5.js/issues), add it. If it's already on this issues list, assign it to yourself or comment on the issue indicating you're working on it. Go ahead and implement it. Submit afterwards a pull request against the master branch (see below for instructions).
 
 
 ### Code Conventions
