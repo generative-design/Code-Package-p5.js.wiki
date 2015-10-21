@@ -4,4 +4,4 @@ This wiki is focused specifically on developing/translating the code package of 
 
 Development
 -----------
-Development Guide -- How to contribute to the Code-Package-p5.js.
+[Development Guide](https://github.com/generative-design/Code-Package-p5.js/wiki/Development) -- How to contribute to the Code-Package-p5.js.
