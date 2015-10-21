@@ -10,6 +10,8 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 * Try to stick as close as possible to the original code.
 * Simply translate the code examples to javascript.
 * Follow the way the code is written by checking already ported examples and get inspired by [idiomatic.js](https://github.com/rwaldron/idiomatic.js/)
+* Sketches in **01_P** are written in [Global Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
+* Sketches in **02_M** are written in [Instance Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
 
 
 ### Setup
