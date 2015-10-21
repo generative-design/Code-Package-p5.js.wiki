@@ -28,4 +28,5 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 1. Fork Code-Package-p5.js.git
 2. Make local changes
 3. Commit and push changes
+4. Mark significant structural changes, if any. (comment the lines via the Github comment feature)
 4. Submit a PR against the `Code-Package-p5.js/master` branch
