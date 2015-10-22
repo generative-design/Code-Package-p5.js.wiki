@@ -34,5 +34,5 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 2. Make local changes
 3. Commit and push changes
    * Preferable a PR per sketch
-   * Mark significant structural changes, if any. (comment the lines via the Github comment feature)
+   * Mark significant structural changes, if any. (comment the lines via the Github comment feature, [example](https://github.com/generative-design/Code-Package-p5.js/pull/4))
 4. Submit a PR against the `Code-Package-p5.js/master` branch
