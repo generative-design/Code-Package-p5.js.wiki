@@ -15,7 +15,7 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 * Every sketch has to have a preview png image e.g. P_1_1_2_01.png
 * Remove the PDF export features, p5.js currently doesn't support this
 * p5 functions aren't defined outside of setup and draw. It's best to declare variables outside setup, and assign them inside setup. [Example](http://forum.processing.org/two/discussion/comment/53347/#Comment_53347)
-
+* favour p5 functions over native javascript ones e.g. `int() vs. parseInt()`
 
 ### Setup
 
