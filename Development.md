@@ -13,6 +13,7 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 * Sketches in **01_P** are written in [Global Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
 * Sketches in **02_M** are written in [Instance Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
 * Every sketch has to have a preview png image e.g. P_1_1_2_01.png
+* Remove the PDF export features, p5.js currently doesn't support this
 
 
 ### Setup
@@ -31,6 +32,6 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 1. Fork Code-Package-p5.js.git
 2. Make local changes
 3. Commit and push changes
-   * One PR per sketch
+   * Preferable a PR per sketch
    * Mark significant structural changes, if any. (comment the lines via the Github comment feature)
 4. Submit a PR against the `Code-Package-p5.js/master` branch
