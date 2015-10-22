@@ -5,13 +5,14 @@ Interested in contributing? Mega!
 First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@generative-gestaltung.de) to let us know you're interested! If it's not on the [issues list](https://github.com/generative-design/Code-Package-p5.js/issues), add it. If it's already on this issues list, assign it to yourself or comment on the issue indicating you're working on it. Go ahead and implement it. Submit afterwards a pull request against the master branch (see below for instructions).
 
 
-### Code Conventions
+### Conventions
 
 * Try to stick as close as possible to the original code.
 * Simply translate the code examples to javascript.
 * Follow the way the code is written by checking already ported examples and get inspired by [idiomatic.js](https://github.com/rwaldron/idiomatic.js/)
 * Sketches in **01_P** are written in [Global Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
 * Sketches in **02_M** are written in [Instance Mode](http://p5js.org/examples/examples/Instance_Mode_Instantiation.php)
+* Every sketch has to have a preview png image e.g. P_1_1_2_01.png
 
 
 ### Setup
