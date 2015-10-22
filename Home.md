@@ -5,3 +5,5 @@ This wiki is focused specifically on developing/translating the code package of 
 Development
 -----------
 [Development Guide](https://github.com/generative-design/Code-Package-p5.js/wiki/Development) -- How to contribute to the Code-Package-p5.js.
+
+[Dependencies Management](https://github.com/generative-design/Code-Package-p5.js/wiki/Dependencies-Management)
