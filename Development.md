@@ -16,6 +16,7 @@ First, write to [benedikt.gross@generative-gestaltung.de](mailto:benedikt.gross@
 * Remove the PDF export features, p5.js currently doesn't support this
 * p5 functions aren't defined outside of setup and draw. It's best to declare variables outside setup, and assign them inside setup. [Example](http://forum.processing.org/two/discussion/comment/53347/#Comment_53347)
 * Favour p5 functions over native javascript ones e.g. `int() vs. parseInt()`
+* Add `'use strict';` to the beginning of every .js file
 
 ### Setup
 
